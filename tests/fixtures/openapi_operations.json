@@ -1,0 +1,1320 @@
+{
+  "DELETE /api-keys/{api_key_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/api-keys/{api_key_id}",
+    "query_params": []
+  },
+  "DELETE /audiences/{id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/audiences/{id}",
+    "query_params": []
+  },
+  "DELETE /automations/{automation_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/automations/{automation_id}",
+    "query_params": []
+  },
+  "DELETE /broadcasts/{id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/broadcasts/{id}",
+    "query_params": []
+  },
+  "DELETE /contact-properties/{id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/contact-properties/{id}",
+    "query_params": []
+  },
+  "DELETE /contacts/{contact_id}/segments/{segment_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/contacts/{contact_id}/segments/{segment_id}",
+    "query_params": []
+  },
+  "DELETE /contacts/{id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/contacts/{id}",
+    "query_params": []
+  },
+  "DELETE /domains/{domain_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/domains/{domain_id}",
+    "query_params": []
+  },
+  "DELETE /events/{identifier}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/events/{identifier}",
+    "query_params": []
+  },
+  "DELETE /inboxes/{inbox_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/inboxes/{inbox_id}",
+    "query_params": []
+  },
+  "DELETE /inboxes/{inbox_id}/drafts/{draft_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/inboxes/{inbox_id}/drafts/{draft_id}",
+    "query_params": []
+  },
+  "DELETE /inboxes/{inbox_id}/labels/{label_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/inboxes/{inbox_id}/labels/{label_id}",
+    "query_params": []
+  },
+  "DELETE /inboxes/{inbox_id}/threads/{thread_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}",
+    "query_params": []
+  },
+  "DELETE /inboxes/{inbox_id}/threads/{thread_id}/labels/{label_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/labels/{label_id}",
+    "query_params": []
+  },
+  "DELETE /oauth/grants/{oauth_grant_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/oauth/grants/{oauth_grant_id}",
+    "query_params": []
+  },
+  "DELETE /segments/{id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/segments/{id}",
+    "query_params": []
+  },
+  "DELETE /suppressions/{suppression}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/suppressions/{suppression}",
+    "query_params": []
+  },
+  "DELETE /templates/{id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/templates/{id}",
+    "query_params": []
+  },
+  "DELETE /topics/{id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/topics/{id}",
+    "query_params": []
+  },
+  "DELETE /webhooks/{webhook_id}": {
+    "body_fields": [],
+    "method": "DELETE",
+    "path": "/webhooks/{webhook_id}",
+    "query_params": []
+  },
+  "GET /api-keys": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/api-keys",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /audiences": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/audiences",
+    "query_params": []
+  },
+  "GET /audiences/{id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/audiences/{id}",
+    "query_params": []
+  },
+  "GET /automations": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/automations",
+    "query_params": [
+      "after",
+      "before",
+      "limit",
+      "status"
+    ]
+  },
+  "GET /automations/{automation_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/automations/{automation_id}",
+    "query_params": []
+  },
+  "GET /automations/{automation_id}/runs": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/automations/{automation_id}/runs",
+    "query_params": [
+      "after",
+      "before",
+      "limit",
+      "status"
+    ]
+  },
+  "GET /automations/{automation_id}/runs/{run_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/automations/{automation_id}/runs/{run_id}",
+    "query_params": []
+  },
+  "GET /broadcasts": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/broadcasts",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /broadcasts/{id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/broadcasts/{id}",
+    "query_params": []
+  },
+  "GET /broadcasts/{id}/clicked-links": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/broadcasts/{id}/clicked-links",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /broadcasts/{id}/recipients": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/broadcasts/{id}/recipients",
+    "query_params": [
+      "after",
+      "before",
+      "bounce_type",
+      "email",
+      "limit",
+      "type"
+    ]
+  },
+  "GET /contact-properties": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/contact-properties",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /contact-properties/{id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/contact-properties/{id}",
+    "query_params": []
+  },
+  "GET /contacts": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/contacts",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /contacts/imports": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/contacts/imports",
+    "query_params": [
+      "after",
+      "before",
+      "limit",
+      "status"
+    ]
+  },
+  "GET /contacts/imports/{id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/contacts/imports/{id}",
+    "query_params": []
+  },
+  "GET /contacts/{contact_id}/segments": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/contacts/{contact_id}/segments",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /contacts/{contact_id}/topics": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/contacts/{contact_id}/topics",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /contacts/{id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/contacts/{id}",
+    "query_params": []
+  },
+  "GET /domains": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/domains",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /domains/{domain_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/domains/{domain_id}",
+    "query_params": []
+  },
+  "GET /domains/{domain_id}/claim": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/domains/{domain_id}/claim",
+    "query_params": []
+  },
+  "GET /domains/{domain_id}/connect-link": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/domains/{domain_id}/connect-link",
+    "query_params": []
+  },
+  "GET /emails": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/emails",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /emails/metrics": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/emails/metrics",
+    "query_params": [
+      "broadcast_id",
+      "dimensions",
+      "domain_id",
+      "email_id",
+      "end_date",
+      "granularity",
+      "metrics",
+      "start_date",
+      "timezone"
+    ]
+  },
+  "GET /emails/receiving": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/emails/receiving",
+    "query_params": [
+      "after",
+      "before",
+      "end_date",
+      "limit",
+      "start_date",
+      "to"
+    ]
+  },
+  "GET /emails/receiving/{email_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/emails/receiving/{email_id}",
+    "query_params": [
+      "html_format"
+    ]
+  },
+  "GET /emails/receiving/{email_id}/attachments": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/emails/receiving/{email_id}/attachments",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /emails/receiving/{email_id}/attachments/{attachment_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/emails/receiving/{email_id}/attachments/{attachment_id}",
+    "query_params": []
+  },
+  "GET /emails/{email_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/emails/{email_id}",
+    "query_params": []
+  },
+  "GET /emails/{email_id}/attachments": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/emails/{email_id}/attachments",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /emails/{email_id}/attachments/{attachment_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/emails/{email_id}/attachments/{attachment_id}",
+    "query_params": []
+  },
+  "GET /events": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/events",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /events/{identifier}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/events/{identifier}",
+    "query_params": []
+  },
+  "GET /inboxes": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /inboxes/{inbox_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}",
+    "query_params": []
+  },
+  "GET /inboxes/{inbox_id}/agent": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/agent",
+    "query_params": []
+  },
+  "GET /inboxes/{inbox_id}/drafts": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/drafts",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /inboxes/{inbox_id}/drafts/{draft_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/drafts/{draft_id}",
+    "query_params": []
+  },
+  "GET /inboxes/{inbox_id}/labels": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/labels",
+    "query_params": []
+  },
+  "GET /inboxes/{inbox_id}/threads": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/threads",
+    "query_params": [
+      "after",
+      "before",
+      "folders",
+      "labels",
+      "limit",
+      "read"
+    ]
+  },
+  "GET /inboxes/{inbox_id}/threads/search": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/threads/search",
+    "query_params": [
+      "after",
+      "bcc",
+      "before",
+      "cc",
+      "end_date",
+      "folders",
+      "from",
+      "has_attachment",
+      "labels",
+      "limit",
+      "query",
+      "read",
+      "start_date",
+      "to"
+    ]
+  },
+  "GET /inboxes/{inbox_id}/threads/{thread_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}",
+    "query_params": []
+  },
+  "GET /inboxes/{inbox_id}/threads/{thread_id}/emails": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/emails",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}",
+    "query_params": []
+  },
+  "GET /logs": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/logs",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /logs/{log_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/logs/{log_id}",
+    "query_params": []
+  },
+  "GET /oauth/grants": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/oauth/grants",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /security-checks": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/security-checks",
+    "query_params": []
+  },
+  "GET /security-checks/{security_check_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/security-checks/{security_check_id}",
+    "query_params": []
+  },
+  "GET /security-checks/{security_check_id}/findings": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/security-checks/{security_check_id}/findings",
+    "query_params": []
+  },
+  "GET /segments": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/segments",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /segments/{id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/segments/{id}",
+    "query_params": []
+  },
+  "GET /segments/{id}/contacts": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/segments/{id}/contacts",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /suppressions": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/suppressions",
+    "query_params": [
+      "after",
+      "before",
+      "limit",
+      "origin"
+    ]
+  },
+  "GET /suppressions/{suppression}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/suppressions/{suppression}",
+    "query_params": []
+  },
+  "GET /templates": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/templates",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /templates/{id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/templates/{id}",
+    "query_params": []
+  },
+  "GET /topics": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/topics",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /topics/{id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/topics/{id}",
+    "query_params": []
+  },
+  "GET /usage": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/usage",
+    "query_params": []
+  },
+  "GET /webhooks": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/webhooks",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ]
+  },
+  "GET /webhooks/{webhook_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/webhooks/{webhook_id}",
+    "query_params": []
+  },
+  "GET /webhooks/{webhook_id}/events": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/webhooks/{webhook_id}/events",
+    "query_params": [
+      "after",
+      "limit"
+    ]
+  },
+  "GET /webhooks/{webhook_id}/events/{event_id}": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/webhooks/{webhook_id}/events/{event_id}",
+    "query_params": []
+  },
+  "GET /webhooks/{webhook_id}/events/{event_id}/attempts": {
+    "body_fields": [],
+    "method": "GET",
+    "path": "/webhooks/{webhook_id}/events/{event_id}/attempts",
+    "query_params": [
+      "after",
+      "limit"
+    ]
+  },
+  "PATCH /api-keys/{api_key_id}": {
+    "body_fields": [
+      "name"
+    ],
+    "method": "PATCH",
+    "path": "/api-keys/{api_key_id}",
+    "query_params": []
+  },
+  "PATCH /automations/{automation_id}": {
+    "body_fields": [
+      "connections",
+      "name",
+      "status",
+      "steps"
+    ],
+    "method": "PATCH",
+    "path": "/automations/{automation_id}",
+    "query_params": []
+  },
+  "PATCH /broadcasts/{id}": {
+    "body_fields": [
+      "audience_id",
+      "from",
+      "html",
+      "name",
+      "preview_text",
+      "reply_to",
+      "segment_id",
+      "subject",
+      "text",
+      "topic_id"
+    ],
+    "method": "PATCH",
+    "path": "/broadcasts/{id}",
+    "query_params": []
+  },
+  "PATCH /contact-properties/{id}": {
+    "body_fields": [
+      "fallback_value"
+    ],
+    "method": "PATCH",
+    "path": "/contact-properties/{id}",
+    "query_params": []
+  },
+  "PATCH /contacts/{contact_id}/topics": {
+    "body_fields": [
+      "id",
+      "subscription"
+    ],
+    "method": "PATCH",
+    "path": "/contacts/{contact_id}/topics",
+    "query_params": []
+  },
+  "PATCH /contacts/{id}": {
+    "body_fields": [
+      "email",
+      "first_name",
+      "last_name",
+      "properties",
+      "unsubscribed"
+    ],
+    "method": "PATCH",
+    "path": "/contacts/{id}",
+    "query_params": []
+  },
+  "PATCH /domains/{domain_id}": {
+    "body_fields": [
+      "capabilities",
+      "click_tracking",
+      "open_tracking",
+      "tls",
+      "tracking_subdomain"
+    ],
+    "method": "PATCH",
+    "path": "/domains/{domain_id}",
+    "query_params": []
+  },
+  "PATCH /emails/{email_id}": {
+    "body_fields": [
+      "scheduled_at"
+    ],
+    "method": "PATCH",
+    "path": "/emails/{email_id}",
+    "query_params": []
+  },
+  "PATCH /events/{identifier}": {
+    "body_fields": [
+      "schema"
+    ],
+    "method": "PATCH",
+    "path": "/events/{identifier}",
+    "query_params": []
+  },
+  "PATCH /inboxes/{inbox_id}": {
+    "body_fields": [
+      "from_name",
+      "name"
+    ],
+    "method": "PATCH",
+    "path": "/inboxes/{inbox_id}",
+    "query_params": []
+  },
+  "PATCH /inboxes/{inbox_id}/agent": {
+    "body_fields": [
+      "actions",
+      "instructions",
+      "tone"
+    ],
+    "method": "PATCH",
+    "path": "/inboxes/{inbox_id}/agent",
+    "query_params": []
+  },
+  "PATCH /inboxes/{inbox_id}/drafts/{draft_id}": {
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "html",
+      "subject",
+      "text",
+      "to"
+    ],
+    "method": "PATCH",
+    "path": "/inboxes/{inbox_id}/drafts/{draft_id}",
+    "query_params": []
+  },
+  "PATCH /inboxes/{inbox_id}/labels/{label_id}": {
+    "body_fields": [
+      "color",
+      "name"
+    ],
+    "method": "PATCH",
+    "path": "/inboxes/{inbox_id}/labels/{label_id}",
+    "query_params": []
+  },
+  "PATCH /inboxes/{inbox_id}/threads/{thread_id}": {
+    "body_fields": [
+      "folder",
+      "read"
+    ],
+    "method": "PATCH",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}",
+    "query_params": []
+  },
+  "PATCH /segments/{id}": {
+    "body_fields": [
+      "name"
+    ],
+    "method": "PATCH",
+    "path": "/segments/{id}",
+    "query_params": []
+  },
+  "PATCH /templates/{id}": {
+    "body_fields": [
+      "alias",
+      "from",
+      "html",
+      "name",
+      "reply_to",
+      "subject",
+      "text",
+      "variables"
+    ],
+    "method": "PATCH",
+    "path": "/templates/{id}",
+    "query_params": []
+  },
+  "PATCH /topics/{id}": {
+    "body_fields": [
+      "description",
+      "name",
+      "visibility"
+    ],
+    "method": "PATCH",
+    "path": "/topics/{id}",
+    "query_params": []
+  },
+  "PATCH /webhooks/{webhook_id}": {
+    "body_fields": [
+      "endpoint",
+      "events",
+      "status"
+    ],
+    "method": "PATCH",
+    "path": "/webhooks/{webhook_id}",
+    "query_params": []
+  },
+  "POST /api-keys": {
+    "body_fields": [
+      "domain_id",
+      "name",
+      "permission"
+    ],
+    "method": "POST",
+    "path": "/api-keys",
+    "query_params": []
+  },
+  "POST /audiences": {
+    "body_fields": [
+      "name"
+    ],
+    "method": "POST",
+    "path": "/audiences",
+    "query_params": []
+  },
+  "POST /automations": {
+    "body_fields": [
+      "connections",
+      "name",
+      "status",
+      "steps"
+    ],
+    "method": "POST",
+    "path": "/automations",
+    "query_params": []
+  },
+  "POST /automations/{automation_id}/duplicate": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/automations/{automation_id}/duplicate",
+    "query_params": []
+  },
+  "POST /automations/{automation_id}/runs/{run_id}/cancel": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/automations/{automation_id}/runs/{run_id}/cancel",
+    "query_params": []
+  },
+  "POST /automations/{automation_id}/runs/{run_id}/retry": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/automations/{automation_id}/runs/{run_id}/retry",
+    "query_params": []
+  },
+  "POST /automations/{automation_id}/stop": {
+    "body_fields": [
+      "drain"
+    ],
+    "method": "POST",
+    "path": "/automations/{automation_id}/stop",
+    "query_params": []
+  },
+  "POST /broadcasts": {
+    "body_fields": [
+      "audience_id",
+      "from",
+      "html",
+      "name",
+      "preview_text",
+      "reply_to",
+      "scheduled_at",
+      "segment_id",
+      "send",
+      "subject",
+      "text",
+      "topic_id"
+    ],
+    "method": "POST",
+    "path": "/broadcasts",
+    "query_params": []
+  },
+  "POST /broadcasts/{id}/cancel": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/broadcasts/{id}/cancel",
+    "query_params": []
+  },
+  "POST /broadcasts/{id}/duplicate": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/broadcasts/{id}/duplicate",
+    "query_params": []
+  },
+  "POST /broadcasts/{id}/send": {
+    "body_fields": [
+      "scheduled_at"
+    ],
+    "method": "POST",
+    "path": "/broadcasts/{id}/send",
+    "query_params": []
+  },
+  "POST /contact-properties": {
+    "body_fields": [
+      "fallback_value",
+      "key",
+      "type"
+    ],
+    "method": "POST",
+    "path": "/contact-properties",
+    "query_params": []
+  },
+  "POST /contacts": {
+    "body_fields": [
+      "audience_id",
+      "email",
+      "first_name",
+      "last_name",
+      "properties",
+      "segments",
+      "topics",
+      "unsubscribed"
+    ],
+    "method": "POST",
+    "path": "/contacts",
+    "query_params": []
+  },
+  "POST /contacts/imports": {
+    "body_fields": [
+      "column_map",
+      "file",
+      "on_conflict",
+      "segments",
+      "topics"
+    ],
+    "method": "POST",
+    "path": "/contacts/imports",
+    "query_params": []
+  },
+  "POST /contacts/{contact_id}/segments/{segment_id}": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/contacts/{contact_id}/segments/{segment_id}",
+    "query_params": []
+  },
+  "POST /domains": {
+    "body_fields": [
+      "capabilities",
+      "click_tracking",
+      "custom_return_path",
+      "name",
+      "open_tracking",
+      "region",
+      "tls",
+      "tracking_subdomain"
+    ],
+    "method": "POST",
+    "path": "/domains",
+    "query_params": []
+  },
+  "POST /domains/claim": {
+    "body_fields": [
+      "click_tracking",
+      "custom_return_path",
+      "name",
+      "open_tracking",
+      "region",
+      "tracking_subdomain"
+    ],
+    "method": "POST",
+    "path": "/domains/claim",
+    "query_params": []
+  },
+  "POST /domains/{domain_id}/claim/verify": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/domains/{domain_id}/claim/verify",
+    "query_params": []
+  },
+  "POST /domains/{domain_id}/forge": {
+    "body_fields": [
+      "custom_return_path"
+    ],
+    "method": "POST",
+    "path": "/domains/{domain_id}/forge",
+    "query_params": []
+  },
+  "POST /domains/{domain_id}/verify": {
+    "body_fields": [
+      "scope"
+    ],
+    "method": "POST",
+    "path": "/domains/{domain_id}/verify",
+    "query_params": []
+  },
+  "POST /emails": {
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "from",
+      "headers",
+      "html",
+      "reply_to",
+      "scheduled_at",
+      "subject",
+      "tags",
+      "template",
+      "text",
+      "to",
+      "topic_id"
+    ],
+    "method": "POST",
+    "path": "/emails",
+    "query_params": []
+  },
+  "POST /emails/batch": {
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "from",
+      "headers",
+      "html",
+      "reply_to",
+      "scheduled_at",
+      "subject",
+      "tags",
+      "template",
+      "text",
+      "to",
+      "topic_id"
+    ],
+    "method": "POST",
+    "path": "/emails/batch",
+    "query_params": []
+  },
+  "POST /emails/{email_id}/cancel": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/emails/{email_id}/cancel",
+    "query_params": []
+  },
+  "POST /emails/{email_id}/share": {
+    "body_fields": [
+      "expires_in"
+    ],
+    "method": "POST",
+    "path": "/emails/{email_id}/share",
+    "query_params": []
+  },
+  "POST /events": {
+    "body_fields": [
+      "name",
+      "schema"
+    ],
+    "method": "POST",
+    "path": "/events",
+    "query_params": []
+  },
+  "POST /events/send": {
+    "body_fields": [
+      "contact_id",
+      "email",
+      "event",
+      "payload"
+    ],
+    "method": "POST",
+    "path": "/events/send",
+    "query_params": []
+  },
+  "POST /inboxes": {
+    "body_fields": [
+      "email_address",
+      "forwarding",
+      "from_name",
+      "name"
+    ],
+    "method": "POST",
+    "path": "/inboxes",
+    "query_params": []
+  },
+  "POST /inboxes/{inbox_id}/drafts": {
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "html",
+      "reply_to_email_id",
+      "subject",
+      "text",
+      "thread_id",
+      "to"
+    ],
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/drafts",
+    "query_params": []
+  },
+  "POST /inboxes/{inbox_id}/drafts/{draft_id}/send": {
+    "body_fields": [
+      "headers"
+    ],
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/drafts/{draft_id}/send",
+    "query_params": []
+  },
+  "POST /inboxes/{inbox_id}/labels": {
+    "body_fields": [
+      "color",
+      "name"
+    ],
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/labels",
+    "query_params": []
+  },
+  "POST /inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}/forward": {
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "headers",
+      "html",
+      "subject",
+      "text",
+      "to"
+    ],
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}/forward",
+    "query_params": []
+  },
+  "POST /inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}/reply": {
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "headers",
+      "html",
+      "reply_all",
+      "subject",
+      "text"
+    ],
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}/reply",
+    "query_params": []
+  },
+  "POST /inboxes/{inbox_id}/threads/{thread_id}/labels": {
+    "body_fields": [
+      "labels"
+    ],
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/labels",
+    "query_params": []
+  },
+  "POST /security-checks/recheck": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/security-checks/recheck",
+    "query_params": []
+  },
+  "POST /segments": {
+    "body_fields": [
+      "audience_id",
+      "filter",
+      "name"
+    ],
+    "method": "POST",
+    "path": "/segments",
+    "query_params": []
+  },
+  "POST /suppressions": {
+    "body_fields": [
+      "email"
+    ],
+    "method": "POST",
+    "path": "/suppressions",
+    "query_params": []
+  },
+  "POST /suppressions/batch/add": {
+    "body_fields": [
+      "emails"
+    ],
+    "method": "POST",
+    "path": "/suppressions/batch/add",
+    "query_params": []
+  },
+  "POST /suppressions/batch/remove": {
+    "body_fields": [
+      "emails",
+      "ids"
+    ],
+    "method": "POST",
+    "path": "/suppressions/batch/remove",
+    "query_params": []
+  },
+  "POST /templates": {
+    "body_fields": [
+      "alias",
+      "from",
+      "html",
+      "name",
+      "reply_to",
+      "subject",
+      "text",
+      "variables"
+    ],
+    "method": "POST",
+    "path": "/templates",
+    "query_params": []
+  },
+  "POST /templates/{id}/duplicate": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/templates/{id}/duplicate",
+    "query_params": []
+  },
+  "POST /templates/{id}/publish": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/templates/{id}/publish",
+    "query_params": []
+  },
+  "POST /topics": {
+    "body_fields": [
+      "default_subscription",
+      "description",
+      "name",
+      "visibility"
+    ],
+    "method": "POST",
+    "path": "/topics",
+    "query_params": []
+  },
+  "POST /webhooks": {
+    "body_fields": [
+      "endpoint",
+      "events"
+    ],
+    "method": "POST",
+    "path": "/webhooks",
+    "query_params": []
+  },
+  "POST /webhooks/{webhook_id}/events/{event_id}/replay": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/webhooks/{webhook_id}/events/{event_id}/replay",
+    "query_params": []
+  },
+  "POST /webhooks/{webhook_id}/signing-secret/rotate": {
+    "body_fields": [],
+    "method": "POST",
+    "path": "/webhooks/{webhook_id}/signing-secret/rotate",
+    "query_params": []
+  },
+  "PUT /inboxes/{inbox_id}/threads/{thread_id}/labels": {
+    "body_fields": [
+      "labels"
+    ],
+    "method": "PUT",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/labels",
+    "query_params": []
+  }
+}
