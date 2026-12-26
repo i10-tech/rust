@@ -105,7 +105,7 @@ jobs:
         id: crate
         run: |
           set -euo pipefail
-          status=$(curl -sS --retry 3 -o /dev/null -w '%{http_code}' -A "${GITHUB_REPOSITORY}" \
+          status=$(curl -sS --retry 3 -o /dev/null -w '%{http_code}' -A "release-check" \
             "https://crates.io/api/v1/crates/i10/${GITHUB_REF_NAME#v}")
           case "$status" in
             200) echo "i10 ${GITHUB_REF_NAME} is already on crates.io." ;;
