@@ -53,8 +53,8 @@ jobs:
       - name: Test (reqwest-middleware)
         run: cargo test --features reqwest-middleware --verbose
 
-      - name: Test (blocking)
-        run: cargo test --features blocking --verbose
+      - name: Test (blocking, the documentation examples are async)
+        run: cargo test --features blocking --lib --tests --verbose
 
       - name: Clippy (default / async)
         if: matrix.rust == 'stable'
